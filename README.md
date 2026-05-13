@@ -1,5 +1,7 @@
 ## Vector Graphics Package
 
+https://github.com/WarrenMondeville/com.unity.vectorgraphics.git#2.0.0.25 
+
 The Vector Graphics package provides an SVG file importer as well as generic vector graphics APIs.
 
 The SVG importer follows a subset of the [SVG 1.1 specification](https://www.w3.org/TR/SVG11/). Once an SVG file is imported, the vector data is tesselated into triangles and a sprite is generated.  This sprite can then be used by the 2D system.  The source for the SVG importer can be found in the `Editor` folder.
